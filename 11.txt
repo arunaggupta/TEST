@@ -1,0 +1,65 @@
+    1  java
+    2  init 0
+    3  ls
+    4  clear
+    5  git
+    6  sudo apt install git
+    7  mvn
+    8  sudo apt install mavan
+    9  sudo apt install maven
+   10  java
+   11  javac
+   12  sudo apt install openjdk-21-jdk-headless
+   13  sudo update-alternatives --config java
+   14  javac
+   15  java
+   16  gedit
+   17  sudo apt install gedit
+   18  pwd
+   19  gedit
+   20  gedit .bashrc
+   21  history
+   22  sudo update-alternatives --config java
+   23  gedit .bashrc
+   24  source .bashrc
+   25  gedit .bashrc
+   26  source .bashrc
+   27  javac
+   28  javap
+   29  git
+   30  git clone https://github.com/arunaggupta/TEST.git
+   31  ls
+   32  cd TEST
+   33  ls
+   34  ls -ltra
+   35  vi .git
+   36  gedit arun.txt
+   37  ls
+   38  git status
+   39  git add .
+   40  git status
+   41  git commit -m "this is first commit"
+   42  git config --global user.email "arun.ag.gupta@gmail.com"
+   43  git config --global user.name "arun"
+   44  git commit -m "this is first commit"
+   45  git push origin main
+   46  ssh-keygen -t ed25519 -C arun.ag.gupta@gmail.com
+   47  cd /home/arun/.ssh
+   48  ls
+   49  cat authorized_keys 
+   50  cat id_ed25519.pub 
+   51  git push origin main
+   52  cd ..
+   53  cd /TEST
+   54  cd ..
+   55  ls
+   56  pwd
+   57  cd 
+   58  ls
+   59  cd TEST
+   60  ls
+   61  git push origin main
+   62  history
+   63  cd /TEST
+   64  history
+   65  history >>11.txt
